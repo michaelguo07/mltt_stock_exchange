@@ -5,7 +5,7 @@
     "abbr": "ATL",
     "primary_color": "#E85A27",
     "secondary_color": "#000000",
-    "logo": "/teams/atlanta_blazers.png"
+    "logo": "teams/atlanta_blazers.png"
   },
   {
     "team_id": 2,
@@ -13,7 +13,7 @@
     "abbr": "BAB",
     "primary_color": "#E02424",
     "secondary_color": "#000000",
-    "logo": "/teams/bay_area_blasters.png"
+    "logo": "teams/bay_area_blasters.png"
   },
   {
     "team_id": 3,
@@ -21,7 +21,7 @@
     "abbr": "CGR",
     "primary_color": "#F0C02F",
     "secondary_color": "#000000",
-    "logo": "/teams/carolina_gold_rush.png"
+    "logo": "teams/carolina_gold_rush.png"
   },
   {
     "team_id": 4,
@@ -29,7 +29,7 @@
     "abbr": "CHI",
     "primary_color": "#1EA9E3",
     "secondary_color": "#00314F",
-    "logo": "/teams/chicago_wind.png"
+    "logo": "teams/chicago_wind.png"
   },
   {
     "team_id": 5,
@@ -37,7 +37,7 @@
     "abbr": "FLC",
     "primary_color": "#3CAF4A",
     "secondary_color": "#F15A29",
-    "logo": "/teams/florida_crocs.png"
+    "logo": "teams/florida_crocs.png"
   },
   {
     "team_id": 6,
@@ -45,7 +45,7 @@
     "abbr": "LAS",
     "primary_color": "#1C7C60",
     "secondary_color": "#00475C",
-    "logo": "/teams/la_spinners.png"
+    "logo": "teams/la_spinners.png"
   },
   {
     "team_id": 7,
@@ -53,7 +53,7 @@
     "abbr": "NY",
     "primary_color": "#4A3A7A",
     "secondary_color": "#9AC9A3",
-    "logo": "/teams/ny_slice.png"
+    "logo": "teams/ny_slice.png"
   },
   {
     "team_id": 8,
@@ -61,7 +61,7 @@
     "abbr": "PP",
     "primary_color": "#64B331",
     "secondary_color": "#000000",
-    "logo": "/teams/portland_paddlers.png"
+    "logo": "teams/portland_paddlers.png"
   },
   {
     "team_id": 9,
@@ -69,7 +69,7 @@
     "abbr": "PR",
     "primary_color": "#00305B",
     "secondary_color": "#B7202F",
-    "logo": "/teams/princeton_revolution.png"
+    "logo": "teams/princeton_revolution.png"
   },
   {
     "team_id": 10,
@@ -77,6 +77,6 @@
     "abbr": "TS",
     "primary_color": "#0055A4",
     "secondary_color": "#E1261C",
-    "logo": "/teams/texas_smash.png"
+    "logo": "teams/texas_smash.png"
   }
 ]
