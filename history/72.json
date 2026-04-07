@@ -1,0 +1,116 @@
+[
+  {
+    "date": "2025-01-10",
+    "vs": "Hiromitsu Kasahara",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2025-01-10",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-01-11",
+    "vs": "Elsayed Lashin",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2025-01-11",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-03-07",
+    "vs": "Jeet Chandra",
+    "result": "Loss",
+    "delta": -5
+  },
+  {
+    "date": "2025-03-09",
+    "vs": "Matilda Ekholm",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2025-09-19",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-09-21",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-10-03",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-01-30",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-01-31",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-02-01",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-02-13",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-02-14",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-02-15",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-03-13",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-03-14",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-03-15",
+    "vs": "Nikhil Kumar",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-03-15",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  }
+]

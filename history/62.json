@@ -1,0 +1,68 @@
+[
+  {
+    "date": "2024-09-14",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-04-13",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-11-07",
+    "vs": "Nandan Naresh",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2025-11-07",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-11-08",
+    "vs": "Alexandre Robinot",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2026-01-17",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-01-18",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-03-13",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-03-14",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-03-15",
+    "vs": "Senura Silva",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-03-15",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  }
+]

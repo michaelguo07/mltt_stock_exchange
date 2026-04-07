@@ -1,0 +1,398 @@
+[
+  {
+    "date": "2024-09-20",
+    "vs": "Mo Zhang",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2024-09-20",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2024-09-21",
+    "vs": "Hong Lin",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2024-09-21",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2024-09-22",
+    "vs": "Debora Vivarelli",
+    "result": "Win",
+    "delta": 5
+  },
+  {
+    "date": "2024-09-22",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2024-10-04",
+    "vs": "Mo Zhang",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2024-10-04",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2024-10-05",
+    "vs": "Wensheng Wei",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2024-10-05",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2024-10-06",
+    "vs": "Rachel Sung",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2024-10-06",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2024-12-13",
+    "vs": "Jiangshan Guo",
+    "result": "Loss",
+    "delta": -4
+  },
+  {
+    "date": "2024-12-13",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2024-12-14",
+    "vs": "Matilda Ekholm",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2024-12-14",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2024-12-15",
+    "vs": "Debora Vivarelli",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2024-12-15",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-01-10",
+    "vs": "Hong Lin",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2025-01-10",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-01-11",
+    "vs": "Jiangshan Guo",
+    "result": "Loss",
+    "delta": -4
+  },
+  {
+    "date": "2025-01-11",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-01-12",
+    "vs": "Lily Zhang",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2025-01-12",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-02-14",
+    "vs": "Lily Zhang",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2025-02-14",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-02-15",
+    "vs": "Matilda Ekholm",
+    "result": "Loss",
+    "delta": -5
+  },
+  {
+    "date": "2025-02-15",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-02-16",
+    "vs": "Mo Zhang",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2025-02-16",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-03-07",
+    "vs": "Tiffany Ke",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2025-03-07",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-03-08",
+    "vs": "Matilda Ekholm",
+    "result": "Win",
+    "delta": 5
+  },
+  {
+    "date": "2025-03-08",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-03-09",
+    "vs": "Kotomi Omoda",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2025-03-09",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-09-05",
+    "vs": "Ge Chi",
+    "result": "Loss",
+    "delta": -4
+  },
+  {
+    "date": "2025-09-05",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-09-06",
+    "vs": "Peiyu Zhu",
+    "result": "Loss",
+    "delta": -5
+  },
+  {
+    "date": "2025-09-06",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-09-07",
+    "vs": "Kotomi Omoda",
+    "result": "Win",
+    "delta": 5
+  },
+  {
+    "date": "2025-09-07",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-11-07",
+    "vs": "Choi Haeeun",
+    "result": "Loss",
+    "delta": -4
+  },
+  {
+    "date": "2025-11-07",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-11-08",
+    "vs": "Jiangshan Guo",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-11-08",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-11-09",
+    "vs": "Matilda Ekholm",
+    "result": "Win",
+    "delta": 5
+  },
+  {
+    "date": "2025-11-09",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-01-09",
+    "vs": "Kotomi Omoda",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2026-01-09",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-01-10",
+    "vs": "Matilda Ekholm",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2026-01-10",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-01-11",
+    "vs": "Rachel Sung",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-01-11",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-01-16",
+    "vs": "Jessica Reyes-Lai",
+    "result": "Loss",
+    "delta": -7
+  },
+  {
+    "date": "2026-01-16",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-01-17",
+    "vs": "Peiyu Zhu",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2026-01-17",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-01-18",
+    "vs": "Mo Zhang",
+    "result": "Win",
+    "delta": 5
+  },
+  {
+    "date": "2026-01-18",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-02-13",
+    "vs": "Tashiya Piyadasa",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2026-02-13",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-02-14",
+    "vs": "Ge Chi",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-02-14",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-02-15",
+    "vs": "Jiangshan Guo",
+    "result": "Loss",
+    "delta": -4
+  },
+  {
+    "date": "2026-02-15",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  }
+]

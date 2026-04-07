@@ -1,0 +1,146 @@
+[
+  {
+    "date": "2025-10-03",
+    "vs": "Marcos Madrid",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2025-10-03",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-10-04",
+    "vs": "Jeongwoo Park",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2025-10-04",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-10-05",
+    "vs": "Eugene Wang",
+    "result": "Win",
+    "delta": 6
+  },
+  {
+    "date": "2025-10-05",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-10-24",
+    "vs": "Robert Gardos",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2025-10-24",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-10-25",
+    "vs": "Wenzhang Tao",
+    "result": "Win",
+    "delta": 5
+  },
+  {
+    "date": "2025-10-25",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-10-26",
+    "vs": "Koyo Kanamitsu",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-10-26",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-01-09",
+    "vs": "Hiromitsu Kasahara",
+    "result": "Loss",
+    "delta": -5
+  },
+  {
+    "date": "2026-01-09",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-01-10",
+    "vs": "Ping Cheng Chang",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-01-10",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-01-11",
+    "vs": "Kou Lei",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2026-01-11",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-03-13",
+    "vs": "Yiran Wu",
+    "result": "Win",
+    "delta": 4
+  },
+  {
+    "date": "2026-03-13",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-03-14",
+    "vs": "Taehyun Kim",
+    "result": "Loss",
+    "delta": -5
+  },
+  {
+    "date": "2026-03-14",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-03-15",
+    "vs": "Wei Wang",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-03-15",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  }
+]

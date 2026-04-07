@@ -1,0 +1,146 @@
+[
+  {
+    "date": "2025-12-12",
+    "vs": "Kou Lei",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-12-12",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-12-13",
+    "vs": "Haocheng Wang",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2025-12-13",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-12-14",
+    "vs": "Elsayed Lashin",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2025-12-14",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-01-09",
+    "vs": "Aditya Sareen",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2026-01-09",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-01-10",
+    "vs": "Min Hyeok Kim",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2026-01-10",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-01-11",
+    "vs": "David McBeath",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2026-01-11",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-01-30",
+    "vs": "Alexandru Cazacu",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2026-01-30",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-01-31",
+    "vs": "Mohamed Shouman",
+    "result": "Win",
+    "delta": 6
+  },
+  {
+    "date": "2026-01-31",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-02-01",
+    "vs": "David McBeath",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2026-02-01",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-03-20",
+    "vs": "Marc Duran",
+    "result": "Win",
+    "delta": 4
+  },
+  {
+    "date": "2026-03-20",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-03-21",
+    "vs": "Shuo Yang",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-03-21",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-03-22",
+    "vs": "Sid Naresh",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2026-03-22",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  }
+]

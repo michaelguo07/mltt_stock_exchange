@@ -1,0 +1,146 @@
+[
+  {
+    "date": "2025-09-19",
+    "vs": "Koki Niwa",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2025-09-19",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-09-20",
+    "vs": "Eugene Wang",
+    "result": "Win",
+    "delta": 4
+  },
+  {
+    "date": "2025-09-20",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-09-21",
+    "vs": "Kayama Yu",
+    "result": "Win",
+    "delta": 4
+  },
+  {
+    "date": "2025-09-21",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-11-21",
+    "vs": "Alexandre Robinot",
+    "result": "Loss",
+    "delta": -5
+  },
+  {
+    "date": "2025-11-21",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-11-22",
+    "vs": "Jinbao Ma",
+    "result": "Win",
+    "delta": 5
+  },
+  {
+    "date": "2025-11-22",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-11-23",
+    "vs": "Robert Gardos",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2025-11-23",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-03-06",
+    "vs": "Kou Lei",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2026-03-06",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-03-07",
+    "vs": "Enzo Angles",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2026-03-07",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-03-08",
+    "vs": "Seungmin Cho",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2026-03-08",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-03-20",
+    "vs": "Kayama Yu",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2026-03-20",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-03-21",
+    "vs": "Hampus Nordberg",
+    "result": "Loss",
+    "delta": -5
+  },
+  {
+    "date": "2026-03-21",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-03-22",
+    "vs": "Koyo Kanamitsu",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-03-22",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  }
+]

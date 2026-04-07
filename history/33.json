@@ -1,0 +1,38 @@
+[
+  {
+    "date": "2025-11-08",
+    "vs": "Mathieu De Saintilan",
+    "result": "Loss",
+    "delta": -4
+  },
+  {
+    "date": "2025-11-09",
+    "vs": "Alexandre Robinot",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-11-09",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-01-10",
+    "vs": "Aditya Sareen",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2026-01-10",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-01-11",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  }
+]

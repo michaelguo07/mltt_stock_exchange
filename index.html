@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MLTT Stock Exchange</title>
+  <meta name="description" content="Trade stocks of Major League Table Tennis players based on real match performance.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <header class="top-bar">
+    <a href="index.html" class="brand">
+      <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/>
+        <polyline points="16 7 22 7 22 13"/>
+      </svg>
+      <span>MLTT Stock Exchange</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html" class="nav-link active">Market</a>
+      <a href="portfolio.html" class="nav-link">Portfolio</a>
+      <a href="leaderboard.html" class="nav-link">Leaderboard</a>
+      <a href="about.html" class="nav-link">About</a>
+      <div class="nav-divider"></div>
+      <a href="#" onclick="logout()" class="nav-link nav-logout">Logout</a>
+    </nav>
+  </header>
+
+  <main style="padding: 2rem; max-width: 900px; margin: 0 auto;">
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Search players...">
+      <div class="sort-controls">
+        <span class="sort-label">Sort by:</span>
+        <button class="sort-btn active" onclick="setSort('stock')" id="sortBtn-stock">Price <span id="sort-stock">▼</span></button>
+        <button class="sort-btn" onclick="setSort('change')" id="sortBtn-change">Change <span id="sort-change"></span></button>
+        <button class="sort-btn" onclick="setSort('name')" id="sortBtn-name">Name <span id="sort-name"></span></button>
+        <button class="sort-btn" onclick="setSort('draft')" id="sortBtn-draft">Draft <span id="sort-draft"></span></button>
+      </div>
+    </div>
+
+    <div id="playerCards" class="card-list"></div>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script>
+    function logout() {
+        localStorage.removeItem("loggedInUser");
+        localStorage.removeItem("user_id");
+        localStorage.removeItem("username");
+        window.location.href = "login.html";
+    }
+  </script>
+
+</body>
+</html>

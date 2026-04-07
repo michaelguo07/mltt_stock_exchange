@@ -1,0 +1,74 @@
+[
+  {
+    "date": "2026-02-13",
+    "vs": "Lily Zhang",
+    "result": "Loss",
+    "delta": -4
+  },
+  {
+    "date": "2026-02-13",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-02-14",
+    "vs": "Tashiya Piyadasa",
+    "result": "Win",
+    "delta": 4
+  },
+  {
+    "date": "2026-02-14",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-03-06",
+    "vs": "Chen Sun",
+    "result": "Loss",
+    "delta": -4
+  },
+  {
+    "date": "2026-03-07",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-03-08",
+    "vs": "Tashiya Piyadasa",
+    "result": "Win",
+    "delta": 4
+  },
+  {
+    "date": "2026-03-08",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-03-20",
+    "vs": "Kotomi Omoda",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2026-03-20",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-03-21",
+    "vs": "Tiffany Ke",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-03-21",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2024-11-15",
+    "vs": "Eric Jouti",
+    "result": "Loss",
+    "delta": -5
+  },
+  {
+    "date": "2024-11-15",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2024-11-16",
+    "vs": "Edward Ly",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2024-11-16",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2024-11-17",
+    "vs": "Sean Zhang",
+    "result": "Loss",
+    "delta": -4
+  },
+  {
+    "date": "2024-11-17",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-09-21",
+    "vs": "Marc Duran",
+    "result": "Loss",
+    "delta": -4
+  },
+  {
+    "date": "2026-01-10",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-01-30",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-03-20",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  }
+]

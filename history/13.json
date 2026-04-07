@@ -1,0 +1,98 @@
+[
+  {
+    "date": "2025-09-05",
+    "vs": "Ved Sheth",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2025-09-05",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-09-06",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-01-16",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-01-17",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-01-18",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-01-30",
+    "vs": "Mohamed Shouman",
+    "result": "Win",
+    "delta": 4
+  },
+  {
+    "date": "2026-01-30",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-01-31",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-02-01",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-02-13",
+    "vs": "Eugene Wang",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2026-02-13",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-02-14",
+    "vs": "Elsayed Lashin",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2026-02-14",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-02-15",
+    "vs": "Seungmin Cho",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2026-02-15",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  }
+]

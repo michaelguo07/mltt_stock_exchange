@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Your Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="top-bar">
+    <a href="index.html" class="brand">
+      <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/>
+        <polyline points="16 7 22 7 22 13"/>
+      </svg>
+      <span>MLTT Stock Exchange</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html" class="nav-link">Market</a>
+      <a href="portfolio.html" class="nav-link active">Portfolio</a>
+      <a href="leaderboard.html" class="nav-link">Leaderboard</a>
+      <a href="about.html" class="nav-link">About</a>
+      <div class="nav-divider"></div>
+      <a href="#" onclick="logout()" class="nav-link nav-logout">Logout</a>
+    </nav>
+  </header>
+
+<main style="padding:2rem; max-width:1000px; margin:auto;">
+
+  <!-- ✅ ACCOUNT SUMMARY -->
+  <div style="background:#020617; padding:20px; border-radius:12px; margin-bottom:25px;">
+    <h3>Account Summary</h3>
+    <p><strong>User:</strong> <span id="username"></span></p>
+    <p><strong>Cash:</strong> <span id="cash"></span></p>
+    <p><strong>Total Invested:</strong> <span id="invested"></span></p>
+    <p><strong>Net Worth:</strong> <span id="netWorth"></span></p>
+    <p><strong>ROI:</strong> <span id="roi"></span></p>
+  </div>
+
+  <!-- ✅ HOLDINGS TABLE -->
+  <div style="background:#020617; padding:20px; border-radius:12px; margin-bottom:25px;">
+    <h3>Your Investments</h3>
+
+    <table style="width:100%; border-collapse:collapse;">
+      <thead>
+        <tr>
+          <th>Player</th>
+          <th>Team</th>
+          <th>Shares</th>
+          <th>Avg Buy</th>
+          <th>Current Price</th>
+          <th>Value</th>
+          <th>P/L</th>
+        </tr>
+      </thead>
+      <tbody id="holdingsBody"></tbody>
+    </table>
+  </div>
+
+  <!-- ✅ TRANSACTION HISTORY -->
+  <div style="background:#020617; padding:20px; border-radius:12px;">
+    <h3>Transaction History</h3>
+    <ul id="historyList"></ul>
+  </div>
+
+</main>
+
+
+<script src="js/portfolio.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+[
+  {
+    "date": "2025-09-05",
+    "vs": "Amy Wang",
+    "result": "Win",
+    "delta": 4
+  },
+  {
+    "date": "2025-09-05",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-09-06",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-09-07",
+    "vs": "Peiyu Zhu",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2025-09-07",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-02-14",
+    "vs": "Amy Wang",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2026-02-14",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  }
+]

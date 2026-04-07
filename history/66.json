@@ -1,0 +1,362 @@
+[
+  {
+    "date": "2024-09-13",
+    "vs": "Wei Wang",
+    "result": "Loss",
+    "delta": -6
+  },
+  {
+    "date": "2024-09-13",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2024-09-14",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2024-09-15",
+    "vs": "Koyo Kanamitsu",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2024-09-15",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2024-11-15",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2024-11-16",
+    "vs": "Alexandru Cazacu",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2024-11-16",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2024-11-17",
+    "vs": "Eugene Wang",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2024-11-17",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-01-10",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-01-11",
+    "vs": "Kai Zhang",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2025-01-11",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-01-12",
+    "vs": "Nandan Naresh",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2025-01-12",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-02-14",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-02-15",
+    "vs": "Sean Zhang",
+    "result": "Loss",
+    "delta": -6
+  },
+  {
+    "date": "2025-03-21",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-03-22",
+    "vs": "Jiangshan Guo",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-03-22",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-03-23",
+    "vs": "Mo Zhang",
+    "result": "Loss",
+    "delta": -4
+  },
+  {
+    "date": "2025-03-23",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-04-12",
+    "vs": "Edward Ly",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2025-04-12",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-04-13",
+    "vs": "Sean Zhang",
+    "result": "Loss",
+    "delta": -4
+  },
+  {
+    "date": "2025-04-13",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-09-05",
+    "vs": "Joao Monteiro",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2025-09-05",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-09-06",
+    "vs": "Hampus Nordberg",
+    "result": "Win",
+    "delta": 4
+  },
+  {
+    "date": "2025-09-06",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-09-07",
+    "vs": "Daniel Gorak",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-09-07",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-11-14",
+    "vs": "Benedek Olah",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2025-11-14",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-11-15",
+    "vs": "Emmanuel Lebesson",
+    "result": "Win",
+    "delta": 4
+  },
+  {
+    "date": "2025-11-15",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-11-16",
+    "vs": "Kayama Yu",
+    "result": "Win",
+    "delta": 4
+  },
+  {
+    "date": "2025-11-16",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-11-21",
+    "vs": "Emmanuel Lebesson",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2025-11-21",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-11-22",
+    "vs": "Marc Duran",
+    "result": "Win",
+    "delta": 4
+  },
+  {
+    "date": "2025-11-22",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-11-23",
+    "vs": "Kou Lei",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2025-11-23",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-12-12",
+    "vs": "Yiran Wu",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2025-12-12",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-12-13",
+    "vs": "Alexandre Robinot",
+    "result": "Win",
+    "delta": 4
+  },
+  {
+    "date": "2025-12-13",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-12-14",
+    "vs": "Ping Cheng Chang",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-12-14",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-02-13",
+    "vs": "Benedek Olah",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2026-02-13",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-02-14",
+    "vs": "Guodong Liang",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2026-02-14",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-02-15",
+    "vs": "Eugene Wang",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2026-02-15",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-03-13",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-03-14",
+    "vs": "Hampus Nordberg",
+    "result": "Loss",
+    "delta": -4
+  },
+  {
+    "date": "2026-03-15",
+    "vs": "Wenzhang Tao",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2026-03-15",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  }
+]

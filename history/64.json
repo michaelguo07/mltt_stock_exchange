@@ -1,0 +1,110 @@
+[
+  {
+    "date": "2024-10-06",
+    "vs": "Alexandru Cazacu",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2024-10-06",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2024-12-13",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2024-12-14",
+    "vs": "Aditya Sareen",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2024-12-14",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2024-12-15",
+    "vs": "Marc Duran",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2024-12-15",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-01-11",
+    "vs": "Nandan Naresh",
+    "result": "Win",
+    "delta": 4
+  },
+  {
+    "date": "2025-01-11",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-03-22",
+    "vs": "Lily Zhang",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-03-22",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-10-24",
+    "vs": "Jishan Liang",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2025-10-24",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-10-25",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-10-26",
+    "vs": "Sid Naresh",
+    "result": "Loss",
+    "delta": -6
+  },
+  {
+    "date": "2025-10-26",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-11-08",
+    "vs": "Anirban Ghosh",
+    "result": "Win",
+    "delta": 4
+  },
+  {
+    "date": "2025-11-08",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  }
+]

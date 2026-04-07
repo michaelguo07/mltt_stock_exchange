@@ -1,0 +1,38 @@
+[
+  {
+    "date": "2025-01-17",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-01-18",
+    "vs": "Nikhil Kumar",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2025-01-19",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-02-14",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-02-15",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-02-16",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  }
+]

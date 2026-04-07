@@ -1,0 +1,398 @@
+[
+  {
+    "date": "2024-09-13",
+    "vs": "Eric Jouti",
+    "result": "Win",
+    "delta": 1
+  },
+  {
+    "date": "2024-09-13",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2024-09-14",
+    "vs": "Jinxin Wang",
+    "result": "Win",
+    "delta": 5
+  },
+  {
+    "date": "2024-09-14",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2024-09-15",
+    "vs": "Daniel Gorak",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2024-09-15",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2024-10-04",
+    "vs": "Benedek Olah",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2024-10-04",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2024-10-05",
+    "vs": "Emmanuel Lebesson",
+    "result": "Win",
+    "delta": 6
+  },
+  {
+    "date": "2024-10-05",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2024-10-06",
+    "vs": "Nandan Naresh",
+    "result": "Win",
+    "delta": 4
+  },
+  {
+    "date": "2024-10-06",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-01-17",
+    "vs": "Emmanuel Lebesson",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2025-01-17",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-01-18",
+    "vs": "Liam Pitchford",
+    "result": "Loss",
+    "delta": -5
+  },
+  {
+    "date": "2025-01-18",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-01-19",
+    "vs": "Kou Lei",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2025-01-19",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-02-28",
+    "vs": "Kou Lei",
+    "result": "Loss",
+    "delta": -5
+  },
+  {
+    "date": "2025-02-28",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-03-01",
+    "vs": "Koyo Kanamitsu",
+    "result": "Loss",
+    "delta": -4
+  },
+  {
+    "date": "2025-03-01",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-03-02",
+    "vs": "Satoshi Aida",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2025-03-02",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-03-07",
+    "vs": "Liam Pitchford",
+    "result": "Loss",
+    "delta": -5
+  },
+  {
+    "date": "2025-03-07",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-03-08",
+    "vs": "Eugene Wang",
+    "result": "Loss",
+    "delta": -4
+  },
+  {
+    "date": "2025-03-08",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-03-09",
+    "vs": "Hiromitsu Kasahara",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2025-03-09",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-09-05",
+    "vs": "Marc Duran",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-09-05",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-09-06",
+    "vs": "Elsayed Lashin",
+    "result": "Loss",
+    "delta": -4
+  },
+  {
+    "date": "2025-09-06",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-09-07",
+    "vs": "Hiromitsu Kasahara",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2025-09-07",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-10-03",
+    "vs": "Ľubomír Pištej",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2025-10-03",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-10-04",
+    "vs": "Emmanuel Lebesson",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2025-10-04",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-10-05",
+    "vs": "Enzo Angles",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2025-10-05",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-10-24",
+    "vs": "Emmanuel Lebesson",
+    "result": "Win",
+    "delta": 6
+  },
+  {
+    "date": "2025-10-24",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-10-25",
+    "vs": "Yiran Wu",
+    "result": "Loss",
+    "delta": -7
+  },
+  {
+    "date": "2025-10-25",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-10-26",
+    "vs": "Benedek Olah",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2025-10-26",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-01-09",
+    "vs": "Joao Monteiro",
+    "result": "Loss",
+    "delta": -4
+  },
+  {
+    "date": "2026-01-09",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-01-10",
+    "vs": "Kayama Yu",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2026-01-10",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-01-11",
+    "vs": "Marcos Madrid",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-01-11",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-03-13",
+    "vs": "Koki Niwa",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2026-03-13",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-03-14",
+    "vs": "Elsayed Lashin",
+    "result": "Win",
+    "delta": 4
+  },
+  {
+    "date": "2026-03-14",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-03-15",
+    "vs": "Enzo Angles",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2026-03-15",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-03-20",
+    "vs": "Koyo Kanamitsu",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2026-03-20",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-03-21",
+    "vs": "Asuka Sakai",
+    "result": "Win",
+    "delta": 5
+  },
+  {
+    "date": "2026-03-21",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-03-22",
+    "vs": "Kayama Yu",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2026-03-22",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  }
+]

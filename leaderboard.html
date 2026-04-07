@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Leaderboard – MLTT Stock Exchange</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="top-bar">
+    <a href="index.html" class="brand">
+      <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/>
+        <polyline points="16 7 22 7 22 13"/>
+      </svg>
+      <span>MLTT Stock Exchange</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html" class="nav-link">Market</a>
+      <a href="portfolio.html" class="nav-link">Portfolio</a>
+      <a href="leaderboard.html" class="nav-link active">Leaderboard</a>
+      <a href="about.html" class="nav-link">About</a>
+      <div class="nav-divider"></div>
+      <a href="#" onclick="logout()" class="nav-link nav-logout">Logout</a>
+    </nav>
+  </header>
+
+  <main style="padding: 2rem; max-width: 600px; margin: auto;">
+    <h2>Leaderboard</h2>
+    <p style="color: var(--text-muted);">Top traders by net worth (from your local data).</p>
+    <table style="width:100%; border-collapse: collapse; margin-top: 1rem;">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>User</th>
+          <th style="text-align:right;">Net Worth</th>
+        </tr>
+      </thead>
+      <tbody id="leaderboardBody"></tbody>
+    </table>
+    <p id="noData" style="display:none; color: var(--text-muted); margin-top: 1rem;">No users yet. Sign up and start trading to appear here.</p>
+  </main>
+
+  <script>
+    function logout() {
+      localStorage.removeItem("loggedInUser");
+      localStorage.removeItem("user_id");
+      localStorage.removeItem("username");
+      window.location.href = "login.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", async () => {
+      if (!localStorage.getItem("loggedInUser") && !localStorage.getItem("user_id")) {
+        window.location.href = "login.html";
+        return;
+      }
+
+      const users = JSON.parse(localStorage.getItem("users") || "[]");
+      const portfolios = JSON.parse(localStorage.getItem("portfolios") || "{}");
+      const players = await fetch("data/players.json").then(r => r.json());
+
+      const rows = users.map(u => {
+        const pid = u.user_id != null ? u.user_id : u.id;
+        const key = pid in portfolios ? pid : String(pid);
+        const port = portfolios[key];
+        let netWorth = 1000;
+        if (port) {
+          netWorth = Number(port.cash) || 0;
+          for (const playerId in port.holdings) {
+            const h = port.holdings[playerId];
+            const shares = (h && typeof h === "object" && h.shares != null) ? h.shares : (typeof h === "number" ? h : 0);
+            const p = players.find(x => String(x.player_id) === String(playerId));
+            const price = p ? (p.stock ?? p.IPO) : 0;
+            netWorth += shares * price;
+          }
+        }
+        return { username: u.username, netWorth };
+      });
+
+      rows.sort((a, b) => b.netWorth - a.netWorth);
+      const tbody = document.getElementById("leaderboardBody");
+      const noData = document.getElementById("noData");
+
+      if (rows.length === 0) {
+        noData.style.display = "block";
+        return;
+      }
+
+      rows.forEach((r, i) => {
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td>${i + 1}</td>
+          <td>${r.username}</td>
+          <td style="text-align:right;">$${r.netWorth.toFixed(2)}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+    });
+  </script>
+</body>
+</html>

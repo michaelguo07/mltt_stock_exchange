@@ -1,0 +1,146 @@
+[
+  {
+    "date": "2024-09-13",
+    "vs": "Daniel Gorak",
+    "result": "Win",
+    "delta": 5
+  },
+  {
+    "date": "2024-09-13",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2024-09-14",
+    "vs": "Jens Lundquist",
+    "result": "Loss",
+    "delta": -2
+  },
+  {
+    "date": "2024-09-14",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2024-09-15",
+    "vs": "Eric Jouti",
+    "result": "Loss",
+    "delta": -7
+  },
+  {
+    "date": "2024-09-15",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2024-10-04",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2024-10-05",
+    "vs": "Jeet Chandra",
+    "result": "Loss",
+    "delta": -4
+  },
+  {
+    "date": "2024-10-05",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2024-12-13",
+    "vs": "Jeet Chandra",
+    "result": "Loss",
+    "delta": -6
+  },
+  {
+    "date": "2025-02-28",
+    "vs": "Edward Ly",
+    "result": "Loss",
+    "delta": -3
+  },
+  {
+    "date": "2025-02-28",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-03-01",
+    "vs": "Jens Lundquist",
+    "result": "Loss",
+    "delta": -4
+  },
+  {
+    "date": "2025-03-01",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-09-19",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-09-21",
+    "vs": "Mohamed Shouman",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2025-09-21",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-10-24",
+    "vs": "Mathieu De Saintilan",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2025-10-24",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-10-25",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-10-26",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-11-08",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-11-09",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-12-14",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  }
+]

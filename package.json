@@ -1,0 +1,12 @@
+{
+  "name": "mltt-stock-exchange",
+  "version": "1.0.0",
+  "description": "Fantasy stock trading game for Major League Table Tennis players",
+  "scripts": {
+    "dev": "npx -y http-server . -p 3000 -c-1",
+    "build-matches": "node scripts/build_match_index.js"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}

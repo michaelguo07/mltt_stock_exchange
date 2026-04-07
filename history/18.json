@@ -1,0 +1,74 @@
+[
+  {
+    "date": "2025-09-05",
+    "vs": "Angel Naranjo",
+    "result": "Win",
+    "delta": 1
+  },
+  {
+    "date": "2025-09-05",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-09-06",
+    "vs": "Jinbao Ma",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2025-09-06",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-09-07",
+    "vs": "David McBeath",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-09-07",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2025-10-03",
+    "vs": "Alexandre Robinot",
+    "result": "Win",
+    "delta": 4
+  },
+  {
+    "date": "2025-10-03",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-10-04",
+    "vs": "Robert Gardos",
+    "result": "Win",
+    "delta": 4
+  },
+  {
+    "date": "2025-10-04",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2025-10-05",
+    "vs": "Wei Wang",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2025-10-05",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "date": "2026-03-20",
+    "vs": "Nikhil Kumar",
+    "result": "Win",
+    "delta": 3
+  },
+  {
+    "date": "2026-03-20",
+    "vs": "Golden Game",
+    "result": "Loss",
+    "delta": -1
+  },
+  {
+    "date": "2026-03-21",
+    "vs": "Ping Cheng Chang",
+    "result": "Win",
+    "delta": 1
+  },
+  {
+    "date": "2026-03-21",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  },
+  {
+    "date": "2026-03-22",
+    "vs": "Angel Naranjo",
+    "result": "Win",
+    "delta": 1
+  },
+  {
+    "date": "2026-03-22",
+    "vs": "Golden Game",
+    "result": "Win",
+    "delta": 2
+  }
+]

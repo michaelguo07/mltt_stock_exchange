@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Player Profile</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+  <header class="top-bar">
+    <a href="index.html" class="brand">
+      <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/>
+        <polyline points="16 7 22 7 22 13"/>
+      </svg>
+      <span>MLTT Stock Exchange</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html" class="nav-link">Market</a>
+      <a href="portfolio.html" class="nav-link">Portfolio</a>
+      <a href="leaderboard.html" class="nav-link">Leaderboard</a>
+      <a href="about.html" class="nav-link">About</a>
+    </nav>
+  </header>
+
+  <main style="padding: 2rem;">
+    
+    <!-- PLAYER HEADER -->
+    <div class="player-header">
+      <img id="playerImage"
+           onerror="this.src='/players/default.png'"
+           style="width:120px;height:120px;border-radius:50%;object-fit:cover;">
+
+      <div>
+        <!-- ✅ PLAYER NAME NOW ABOVE TEAM -->
+        <h1 id="playerName" style="margin:0;"></h1>
+
+
+        <p class ="draftPick">
+            Draft Rank: <span id="draftPick">1</span>
+        </p>
+
+
+    
+
+        <h3 id="teamName" style="margin:6px 0 6px 0;"></h3>
+        
+        <img id="teamLogo" class="team-logo-large">
+
+        <!-- ✅ DRAFT INFO -->
+        <p id="draftInfo" style="margin-top:10px;color:#9ca3af;"></p>
+
+        <p style="margin-top:10px;">Current Stock: <span id="currentStock"></span></p>
+        <p>IPO Price: <span id="ipoPrice"></span></p>
+      </div>
+    </div>
+
+    <!-- STOCK HISTORY -->
+    <div style="display:grid; grid-template-columns: 1fr 1fr; gap:40px; margin-top:40px;">
+
+    <!-- LEFT SIDE: GRAPH + HISTORY -->
+    <div>
+        <h3>Stock History</h3>
+        <canvas id="stockChart" height="140"></canvas>
+        <ul id="historyList" style="margin-top:20px;"></ul>
+    </div>
+
+    <!-- RIGHT SIDE: BUY / SELL PANEL (PLACEHOLDER) -->
+    <div style="background:#020617; padding:20px; border-radius:12px;">
+        <h3>Trade Shares</h3>
+
+        <p><strong>Your Cash:</strong> $<span id="userCash">0</span></p>
+        <p><strong>Your Shares:</strong> <span id="userShares">0</span></p>
+
+
+        <div style="margin-top:20px;">
+        <label>Buy Shares</label><br>
+        <input type="number" min="1" id="buyAmount" style="width:100%;margin-top:6px;">
+        <button onclick="buyShares()" style="margin-top:10px;width:100%;">Buy</button>
+
+        </div>
+
+        <div style="margin-top:20px;">
+        <label>Sell Shares</label><br>
+        <input type="number" min="1" id="sellAmount" style="width:100%;margin-top:6px;">
+        <button onclick="sellShares()" style="margin-top:10px;width:100%;">Sell</button>
+
+        </div>
+    </div>
+
+    </div>
+
+
+
+  </main>
+
+  <script src="js/player.js"></script>
+</body>
+</html>
